@@ -4,6 +4,7 @@ This uses the MediaWiki API to bypass Cloudflare protection.
 """
 
 import json
+import re
 from pathlib import Path
 from typing import List, Optional, Dict, Any
 
@@ -191,11 +192,6 @@ class VolumeScraper:
         Returns:
             List of ScrapingResult objects
         """
-        if end_volume is None:
-            end_volume = self.settings.last_volume
-
-        logger.info(f"Scraping volumes {start_volume} to {end_volume}")
-
         results = []
         soup = None
 
@@ -210,6 +206,12 @@ class VolumeScraper:
                 error=f"Failed to fetch volumes page: {str(e)}",
                 url=self.base_url
             )]
+
+        if end_volume is None:
+            # Include volumes already listed on the wiki but not yet in settings
+            page_volumes = [int(t["id"].split("_")[1]) for t in soup.find_all("table", id=re.compile(r"^Volume_\d+$"))]
+            end_volume = max([self.settings.last_volume, *page_volumes])
+        logger.info(f"Scraping volumes {start_volume} to {end_volume}")
 
         for volume_number in range(start_volume, end_volume + 1):
             try:

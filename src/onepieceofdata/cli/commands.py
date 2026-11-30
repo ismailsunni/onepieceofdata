@@ -395,23 +395,14 @@ def scrape_volumes(start_volume: int, end_volume: Optional[int], parallel: bool,
     
     scraper = VolumeScraper()
     
-    # Set defaults
-    if end_volume is None:
-        end_volume = settings.last_volume
     if output is None:
         output = settings.data_dir / "volumes.json"
-    
-    click.echo(f"🎯 Scraping volumes {start_volume} to {end_volume}")
-    
+
+    click.echo(f"🎯 Scraping volumes {start_volume} to {end_volume or 'last on the wiki'}")
+
     try:
-        # Show progress bar
-        with click.progressbar(
-            length=end_volume - start_volume + 1,
-            label=f"Scraping volumes {start_volume}-{end_volume}"
-        ) as bar:
-            results = scraper.scrape_volumes(start_volume, end_volume)
-            bar.update(len(results))
-        
+        results = scraper.scrape_volumes(start_volume, end_volume)
+
         # Export results
         success = scraper.export_to_json(results, str(output))
         
@@ -564,9 +555,12 @@ def parse(
             click.echo(f"\n✅ Data parsing completed!")
             click.echo(f"📊 Results: {success_count}/{total_files} files loaded successfully")
             click.echo(f"💾 Database saved to: {database_path}")
-            
+            if success_count < total_files:
+                sys.exit(1)
+
     except Exception as e:
         click.echo(f"❌ Data parsing failed: {str(e)}")
+        sys.exit(1)
 
 
 @main.command()

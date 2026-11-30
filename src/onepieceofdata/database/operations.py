@@ -246,7 +246,8 @@ class DatabaseManager:
             conn.execute("DELETE FROM coc")
             conn.execute("DELETE FROM chapter")
             logger.info("Cleared existing chapter and CoC data")
-            
+
+            failed = []
             for chapter_data in chapters_data:
                 try:
                     # Extract and clean data
@@ -278,6 +279,10 @@ class DatabaseManager:
                     # Convert pages to int using helper function
                     num_page = self._parse_page_number(num_page)
                     
+                    # The wiki can assign a chapter to a volume before the Volumes page lists it
+                    if volume is not None:
+                        conn.execute("INSERT INTO volume (number) VALUES (?) ON CONFLICT DO NOTHING", [volume])
+
                     # Insert chapter (simple INSERT since table is cleared)
                     conn.execute("""
                         INSERT INTO chapter 
@@ -314,9 +319,12 @@ class DatabaseManager:
                         
                 except Exception as e:
                     logger.error(f"Failed to insert chapter {chapter_data.get('chapter_number', 'unknown')}: {str(e)}")
-                    continue
-            
+                    failed.append(chapter_data.get('chapter_number'))
+
             conn.commit()
+            if failed:
+                logger.error(f"Failed to insert {len(failed)} chapters: {failed}")
+                return False
             logger.success(f"Successfully loaded {len(chapters_data)} chapters")
             return True
             
