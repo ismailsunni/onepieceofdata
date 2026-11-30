@@ -4407,5 +4407,20 @@
         "slug": "Manmayer_Gunko"
       }
     ]
+  },
+  {
+    "volume_number": 116,
+    "english_title": "King of the World",
+    "japanese_title": "世界の王",
+    "cover_characters": [
+      {
+        "name": "Monkey D. Luffy",
+        "slug": "Monkey_D._Luffy"
+      },
+      {
+        "name": "Nerona Imu",
+        "slug": "Nerona_Imu"
+      }
+    ]
   }
 ]
