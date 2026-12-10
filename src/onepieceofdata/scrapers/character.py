@@ -101,7 +101,13 @@ class CharacterScraper:
             soup = BeautifulSoup(html, 'html.parser')
 
             # Find portable infobox
-            infobox = soup.find('aside', {'class': 'portable-infobox'})
+            # Some pages have extra title-only infoboxes before the real one:
+            # take the one with the most data fields.
+            infobox = max(
+                soup.find_all('aside', {'class': 'portable-infobox'}),
+                key=lambda a: len(a.find_all('div', {'data-source': True})),
+                default=None,
+            )
             if not infobox:
                 logger.debug(f"No portable infobox found for {character_name}")
                 return character_info

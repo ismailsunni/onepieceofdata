@@ -8,6 +8,7 @@ import duckdb
 import pandas as pd
 from loguru import logger
 import re
+from urllib.parse import unquote
 
 from ..models.data import ChapterModel, VolumeModel, CharacterModel, ArcModel, SagaModel, ScrapingResult
 from ..config.settings import get_settings
@@ -392,7 +393,11 @@ class DatabaseManager:
                 volumes_data = json.load(f)
             
             conn = self.connect()
-            
+            alias_path = Path("data/character_aliases.json")
+            aliases = json.loads(alias_path.read_text()) if alias_path.exists() else {}
+            known = {r[0] for r in conn.execute("SELECT id FROM character").fetchall()}
+            skipped = set()
+
             # Clear existing COV data first
             conn.execute("DELETE FROM cov")
             logger.info("Cleared existing COV data")
@@ -408,11 +413,20 @@ class DatabaseManager:
                         logger.warning(f"Volume missing volume_number: {volume_data}")
                         continue
                     
+                    seen = set()
                     for char_data in cover_characters:
                         try:
-                            # Use slug as character identifier (same as character table id)
-                            character_id = char_data.get('slug', char_data.get('name', ''))
-                            
+                            # Slugs come from hrefs: decode them, keep a section anchor's
+                            # name (Usopp/...#Sogeking), then resolve aliases.
+                            slug = unquote(char_data.get('slug', char_data.get('name', ''))).split('#')[-1]
+                            character_id = aliases.get(slug, slug)
+                            if character_id and character_id not in known:
+                                skipped.add(character_id)
+                                continue
+                            if character_id in seen:
+                                continue
+                            seen.add(character_id)
+
                             if character_id:
                                 conn.execute("""
                                     INSERT INTO cov 
@@ -432,6 +446,8 @@ class DatabaseManager:
                     continue
             
             conn.commit()
+            if skipped:
+                logger.warning(f"Skipped cover entries that are not characters: {sorted(skipped)}")
             logger.success(f"Successfully loaded {total_cov_entries} COV entries from {len(volumes_data)} volumes")
             return True
             

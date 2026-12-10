@@ -116,6 +116,7 @@ class FandomAPIClient:
             'prop': 'revisions',
             'rvprop': 'content',
             'rvslots': 'main',
+            'redirects': 1,
         }
 
         try:
@@ -216,11 +217,17 @@ class FandomAPIClient:
             'action': 'parse',
             'page': title,
             'prop': 'text',
+            'redirects': 1,
         }
 
         try:
             data = self._make_request(params)
-            html = data.get('parse', {}).get('text', {}).get('*', '')
+            parse = data.get('parse', {})
+            if any(r.get('tofragment') for r in parse.get('redirects', [])):
+                # A redirect to a section of another page (e.g. an animal species
+                # list) would yield that page's infobox: keep it empty instead.
+                return '<!-- section redirect -->'
+            html = parse.get('text', {}).get('*', '')
 
             logger.debug(f"Retrieved HTML for: {title} ({len(html)} chars)")
             return html

@@ -49,6 +49,11 @@ BATCH_SIZE = 50  # MediaWiki anonymous API limit
 # Map them to their real wiki page title.
 WIKI_TITLE_OVERRIDES: Dict[str, str] = {
     "Wolf": "Wolf (Elbaph)",
+    # Bare titles that became disambiguation pages or were renamed.
+    "Ryuma": "Shimotsuki Ryuma",
+    "Minatomo": "Minatomo (Wano)",
+    "Dr._Fishbonen": "Fishbonen",
+    "Tequila_Wolf_Chief": "Chief (Tequila Wolf)",
 }
 
 
