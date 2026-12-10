@@ -1,37 +1,9 @@
 {
-  "last_sync": "2026-12-08T05:12:31.469823",
+  "last_sync": "2026-12-09T11:30:09.009908",
   "tables": {
-    "saga": {
-      "row_count": 11,
-      "last_synced": "2026-12-08T05:12:32.323250"
-    },
-    "arc": {
-      "row_count": 33,
-      "last_synced": "2026-12-08T05:12:33.171118"
-    },
-    "volume": {
-      "row_count": 116,
-      "last_synced": "2026-12-08T05:12:34.021136"
-    },
-    "chapter": {
-      "row_count": 1201,
-      "last_synced": "2026-12-08T05:12:34.868796"
-    },
-    "character": {
-      "row_count": 1471,
-      "last_synced": "2026-12-08T05:12:35.719107"
-    },
-    "character_affiliation": {
-      "row_count": 1967,
-      "last_synced": "2026-12-08T05:12:36.567295"
-    },
-    "character_devil_fruit": {
-      "row_count": 178,
-      "last_synced": "2026-12-08T05:12:37.415612"
-    },
-    "character_occupation": {
-      "row_count": 2075,
-      "last_synced": "2026-12-08T05:12:38.264567"
+    "character_poll": {
+      "row_count": 2745,
+      "last_synced": "2026-12-09T11:30:09.117344"
     }
   }
 }

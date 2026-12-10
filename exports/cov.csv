@@ -88,7 +88,6 @@ volume,character
 18,Nefertari_Vivi
 18,Portgas_D._Ace
 18,Matsuge
-18,Kung-Fu_Dugong
 19,Monkey_D._Luffy
 19,Usopp
 19,Koza
@@ -134,7 +133,7 @@ volume,character
 25,Shanks
 25,Marshall_D._Teach
 25,Buggy
-25,Master
+25,Caesar_Clown
 25,Sengoku
 26,Monkey_D._Luffy
 26,Roronoa_Zoro
@@ -179,7 +178,6 @@ volume,character
 32,Sanji
 32,Tony_Tony_Chopper
 32,Nico_Robin
-32,South_Bird
 33,Monkey_D._Luffy
 33,Foxy
 33,Porche
@@ -197,11 +195,9 @@ volume,character
 34,Paulie
 34,Rob_Lucci
 34,Kaku
-34,Yagara_Bull
 35,Monkey_D._Luffy
 35,Usopp
 35,Franky
-35,Mozu_and_Kiwi
 35,Mozu_and_Kiwi
 36,Monkey_D._Luffy
 36,Nico_Robin
@@ -216,7 +212,7 @@ volume,character
 37,Franky
 37,Iceburg
 38,Monkey_D._Luffy
-38,Personality_and_Relationships#Sogeking
+38,Usopp
 38,Sanji
 38,Kokoro
 38,Chimney
@@ -237,7 +233,7 @@ volume,character
 40,Kashii
 41,Monkey_D._Luffy
 41,Nico_Robin
-41,Personality_and_Relationships#Sogeking
+41,Usopp
 41,Jaguar_D._Saul
 41,Nico_Olvia
 42,Rob_Lucci
@@ -273,7 +269,6 @@ volume,character
 46,Tony_Tony_Chopper
 46,Brook
 46,Cerberus
-46,Zombies
 47,Monkey_D._Luffy
 47,Gecko_Moria
 47,Hogback
@@ -295,7 +290,7 @@ volume,character
 49,Brook
 49,Gecko_Moria
 49,Bartholomew_Kuma
-49,Charlotte_Lola
+49,Lola
 50,Monkey_D._Luffy
 50,Roronoa_Zoro
 50,Nami
@@ -333,7 +328,6 @@ volume,character
 54,Sadi
 54,Saldeath
 54,Minotaurus
-54,Blue_Gorillas
 55,Monkey_D._Luffy
 55,Portgas_D._Ace
 55,Bentham
@@ -350,7 +344,7 @@ volume,character
 56,Daz_Bonez
 57,Monkey_D._Luffy
 57,Edward_Newgate
-57,Polo_Marco
+57,Marco
 57,Jozu
 57,Vista
 57,Blamenco
@@ -444,7 +438,7 @@ volume,character
 67,Franky
 67,Smoker
 67,Tashigi
-67,Kin%27emon
+67,Kin'emon
 67,Monet
 67,Caesar_Clown
 68,Monkey_D._Luffy
@@ -465,7 +459,7 @@ volume,character
 70,Monkey_D._Luffy
 70,Nami
 70,Usopp
-70,General_Franky
+70,Franky
 70,Trafalgar_D._Water_Law
 70,Donquixote_Doflamingo
 70,Baby_5
@@ -477,7 +471,7 @@ volume,character
 71,Roronoa_Zoro
 71,Sanji
 71,Franky
-71,Kin%27emon
+71,Kin'emon
 71,Elizabello_II
 71,Bartolomeo
 71,Sai
@@ -538,7 +532,7 @@ volume,character
 76,Bartolomeo
 76,Leo
 76,Kyros
-76,Kurozumi_Kanjuro
+76,Kanjuro
 76,Cavendish
 76,Farul
 76,Sabo
@@ -629,11 +623,11 @@ volume,character
 83,Charlotte_Linlin
 83,Napoleon
 83,Charlotte_Praline
-83,Charlotte_Br%C3%BBl%C3%A9e
+83,Charlotte_Brûlée
 83,Charlotte_Perospero
 83,Charlotte_Cracker
 83,Charlotte_Opera
-83,Charlotte_Mont-d%27Or
+83,Charlotte_Mont-d'Or
 83,Charlotte_Chiffon
 84,Monkey_D._Luffy
 84,Sanji
@@ -664,9 +658,9 @@ volume,character
 87,Charlotte_Katakuri
 87,Charlotte_Daifuku
 87,Charlotte_Oven
-87,Charlotte_Mont-d%27Or
+87,Charlotte_Mont-d'Or
 87,Charlotte_Compote
-87,Charlotte_Br%C3%BBl%C3%A9e
+87,Charlotte_Brûlée
 87,Charlotte_Smoothie
 87,Charlotte_Galette
 87,Tamago
@@ -711,7 +705,7 @@ volume,character
 91,Nico_Robin
 91,Franky
 91,Brook
-91,Kurozumi_Tama
+91,Tama
 92,Monkey_D._Luffy
 92,Roronoa_Zoro
 92,Usopp
@@ -737,7 +731,7 @@ volume,character
 94,Kikunojo
 94,Kawamatsu
 94,Hyougoro
-94,Kurozumi_Tama
+94,Tama
 94,Kaidou
 94,Charlotte_Linlin
 95,Monkey_D._Luffy
@@ -755,13 +749,13 @@ volume,character
 96,Shanks
 96,Buggy
 96,Edward_Newgate
-96,Polo_Marco
+96,Marco
 96,Jozu
 96,Marshall_D._Teach
 97,Monkey_D._Luffy
 97,Trafalgar_D._Water_Law
 97,Eustass_Kid
-97,Who%27s_Who
+97,Who's-Who
 97,X_Drake
 97,Page_One
 97,Sasaki
@@ -769,7 +763,7 @@ volume,character
 97,Ulti
 98,Monkey_D._Luffy
 98,Yamato
-98,Kin%27emon
+98,Kin'emon
 98,Denjiro
 98,Izou
 98,Kikunojo
@@ -786,7 +780,6 @@ volume,character
 99,Zeus
 99,Napoleon
 99,Prometheus
-99,Homies
 100,Monkey_D._Luffy
 100,Roronoa_Zoro
 100,Sanji
