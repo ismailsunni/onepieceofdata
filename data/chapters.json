@@ -228714,6 +228714,12 @@
         "full_text": "Ethanbaron V. Nusjuro"
       },
       {
+        "name": "Shepherd Ju Peter",
+        "url": "/wiki/Shepherd_Ju_Peter",
+        "note": "silhouette",
+        "full_text": "Shepherd Ju Peter"
+      },
+      {
         "name": "Marines",
         "url": "/wiki/Marines",
         "note": "flashback",
@@ -239457,26 +239463,38 @@
       {
         "name": "Mokomo Dukedom",
         "url": "/wiki/Mokomo_Dukedom",
-        "note": "",
+        "note": "obscured",
         "full_text": "Mokomo Dukedom"
       },
       {
         "name": "Carrot",
         "url": "/wiki/Carrot",
-        "note": "",
+        "note": "obscured",
         "full_text": "Carrot"
       },
       {
         "name": "Wano Country",
         "url": "/wiki/Wano_Country",
-        "note": "",
+        "note": "obscured",
         "full_text": "Wano Country"
       },
       {
         "name": "Yamato",
         "url": "/wiki/Yamato",
-        "note": "",
+        "note": "obscured",
         "full_text": "Yamato"
+      },
+      {
+        "name": "Elbaph",
+        "url": "/wiki/Elbaph",
+        "note": "obscured",
+        "full_text": "Elbaph"
+      },
+      {
+        "name": "Loki",
+        "url": "/wiki/Loki",
+        "note": "obscured",
+        "full_text": "Loki"
       }
     ],
     "volume": "TBA",
@@ -239484,5 +239502,150 @@
     "pages": "17",
     "release_date": "December 7, 2026",
     "jump_info": "2027 Issue 1"
+  },
+  {
+    "chapter_number": 1202,
+    "title": "I Want to Live",
+    "english_name": "I Want to Live",
+    "japanese_title": "生きたい",
+    "characters": [
+      {
+        "name": "Pirate",
+        "url": "/wiki/Pirate",
+        "note": "",
+        "full_text": "Pirate"
+      },
+      {
+        "name": "World Government",
+        "url": "/wiki/World_Government",
+        "note": "",
+        "full_text": "World Government"
+      },
+      {
+        "name": "Straw Hat Pirates",
+        "url": "/wiki/Straw_Hat_Pirates",
+        "note": "flashback",
+        "full_text": "Straw Hat Pirates"
+      },
+      {
+        "name": "Brook",
+        "url": "/wiki/Brook",
+        "note": "flashback",
+        "full_text": "Brook"
+      },
+      {
+        "name": "Rocks Pirates",
+        "url": "/wiki/Rocks_Pirates",
+        "note": "flashback",
+        "full_text": "Rocks Pirates"
+      },
+      {
+        "name": "Rocks D. Xebec",
+        "url": "/wiki/Rocks_D._Xebec",
+        "note": "flashback",
+        "full_text": "Rocks D. Xebec"
+      },
+      {
+        "name": "Kuja Pirates",
+        "url": "/wiki/Kuja_Pirates",
+        "note": "cover",
+        "full_text": "Kuja Pirates"
+      },
+      {
+        "name": "Boa Hancock",
+        "url": "/wiki/Boa_Hancock",
+        "note": "cover",
+        "full_text": "Boa Hancock"
+      },
+      {
+        "name": "First Twenty",
+        "url": "/wiki/First_Twenty",
+        "note": "flashback",
+        "full_text": "First Twenty"
+      },
+      {
+        "name": "Nerona Imu",
+        "url": "/wiki/Nerona_Imu",
+        "note": "flashback",
+        "full_text": "Nerona Imu"
+      },
+      {
+        "name": "Five Elders",
+        "url": "/wiki/Five_Elders",
+        "note": "flashback",
+        "full_text": "Five Elders"
+      },
+      {
+        "name": "Jaygarcia Saturn",
+        "url": "/wiki/Jaygarcia_Saturn",
+        "note": "flashback",
+        "full_text": "Jaygarcia Saturn"
+      },
+      {
+        "name": "Marcus Mars",
+        "url": "/wiki/Marcus_Mars",
+        "note": "flashback",
+        "full_text": "Marcus Mars"
+      },
+      {
+        "name": "Topman Warcury",
+        "url": "/wiki/Topman_Warcury",
+        "note": "flashback",
+        "full_text": "Topman Warcury"
+      },
+      {
+        "name": "Ethanbaron V. Nusjuro",
+        "url": "/wiki/Ethanbaron_V._Nusjuro",
+        "note": "flashback",
+        "full_text": "Ethanbaron V. Nusjuro"
+      },
+      {
+        "name": "Shepherd Ju Peter",
+        "url": "/wiki/Shepherd_Ju_Peter",
+        "note": "flashback",
+        "full_text": "Shepherd Ju Peter"
+      },
+      {
+        "name": "Knights of God",
+        "url": "/wiki/Knights_of_God",
+        "note": "flashback",
+        "full_text": "Knights of God"
+      },
+      {
+        "name": "Manmayer Gunko",
+        "url": "/wiki/Manmayer_Gunko",
+        "note": "flashback",
+        "full_text": "Manmayer Gunko"
+      },
+      {
+        "name": "Manmayer Gurou",
+        "url": "/wiki/Manmayer_Gurou",
+        "note": "flashback",
+        "full_text": "Manmayer Gurou"
+      },
+      {
+        "name": "Esperia Kingdom",
+        "url": "/wiki/Esperia_Kingdom",
+        "note": "flashback",
+        "full_text": "Esperia Kingdom"
+      },
+      {
+        "name": "Reuven",
+        "url": "/wiki/Reuven",
+        "note": "flashback",
+        "full_text": "Reuven"
+      },
+      {
+        "name": "Candelle",
+        "url": "/wiki/Candelle",
+        "note": "flashback",
+        "full_text": "Candelle"
+      }
+    ],
+    "volume": "TBA",
+    "chapter_display": "1202",
+    "pages": "19",
+    "release_date": "December 21, 2026",
+    "jump_info": "2027 Issue 3-4"
   }
 ]
